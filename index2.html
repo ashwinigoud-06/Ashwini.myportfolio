@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html>
+<head>
+
+<title>Peace Yoga Studio</title>
+
+<link rel="stylesheet" href="style1.css">
+
+</head>
+
+<body>
+
+<nav>
+<h2 class="logo">Peace Yoga</h2>
+
+<ul>
+<li><a href="#home">Home</a></li>
+<li><a href="#about">About</a></li>
+<li><a href="#classes">Classes</a></li>
+<li><a href="#gallery">Gallery</a></li>
+<li><a href="#contact">Contact</a></li>
+</ul>
+</nav>
+
+
+<section id="home" class="hero">
+
+<h1>Welcome to Peace Yoga Studio</h1>
+
+<p>Balance your mind, body, and soul.</p>
+
+<button onclick="joinClass()">Join Now</button>
+
+</section>
+
+
+<section id="about">
+
+<h2>About Yoga</h2>
+
+<p>
+Yoga improves flexibility, strength, and mental peace.
+Join our yoga classes to experience a healthier life.
+</p>
+
+</section>
+
+
+<section id="classes">
+
+<h2>Our Yoga Classes</h2>
+
+<div class="class-container">
+
+<div class="card">
+<h3>Beginner Yoga</h3>
+<p>Perfect for beginners.</p>
+</div>
+
+<div class="card">
+<h3>Power Yoga</h3>
+<p>Improve strength and endurance.</p>
+</div>
+
+<div class="card">
+<h3>Meditation Yoga</h3>
+<p>Relax your mind.</p>
+</div>
+
+</div>
+
+</section>
+
+
+<section id="gallery">
+
+<h2>Yoga Gallery</h2>
+
+<div class="gallery">
+
+<img src="yoga.png">
+<img src="yoga1.png">
+<img src="yoga2.png">
+
+</div>
+
+</section>
+
+
+<section id="contact">
+
+<h2>Contact Us</h2>
+
+<form onsubmit="sendMessage(event)">
+
+<input type="text" placeholder="Your Name" required>
+
+<input type="email" placeholder="Your Email" required>
+
+<textarea placeholder="Message"></textarea>
+
+<button type="submit">Send Message</button>
+
+</form>
+
+</section>
+
+
+<script src="javascript.js"></script>
+
+</body>
+</html>
+
+
+
